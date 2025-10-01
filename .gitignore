@@ -1,0 +1,37 @@
+# Environment variables
+.env
+
+# Virtual environments
+.venv/
+myenv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# FAISS indices
+*.faiss
+*.index
